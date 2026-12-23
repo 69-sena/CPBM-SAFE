@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="assets/poto1.png" width="250">
-  <img src="assets/poto2.png" width="250">
+  <img src="assets/poto1.jpg" width="250">
+  <img src="assets/poto2.jpg" width="250">
 </p>
 
 PB MOBILE CHEAT
