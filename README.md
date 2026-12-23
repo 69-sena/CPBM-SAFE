@@ -4,14 +4,14 @@ Simple PB Mobile modification project.
 
 Information
 
-- Project: PB Mobile Cheat
+- Project: PB Mobile Mod
 - Developer: MR. SENA
 - Platform: Android
 - Status: Experimental
 
 Disclaimer
 
-For educational and research purposes only.
+Banned at the user's own risk.
 
 ---
 
